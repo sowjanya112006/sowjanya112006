@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Sowjanya! 👋
 
-<!--
-**sowjanya112006/sowjanya112006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech – Computer Science and Technology (CST) Student
 
-Here are some ideas to get you started:
+💻 Aspiring Frontend Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+- HTML
+- CSS
+- JavaScript
+- React JS
+- Bootstrap
+
+### My Projects
+- [Food Ordering & Restaurant Portal](https://github.com/sowjanya112006/Food-Ordering-Restaurant-Portal)
+- [SnapAura – Photography Studio](https://github.com/sowjanya112006/SnapAura-Photography-Studio)
+
+### Connect With Me
+- GitHub: [@sowjanya112006](https://github.com/sowjanya112006)
+- Email: sowjanya.uppu24@sasi.ac.in
+
+⭐ Always learning and building new things!
